@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pengi.co</title>
+</head>
+<body style="background-color: rgb(80, 80, 80);">
+    <h1 style="font-size: 55px; color: rgb(40, 157, 247); text-align: center;">สร้างบัญชีใหม่</h1>
+    <h2 style="color: white; text-align: center;">เข้าร่วมชุมชนของนักอ่านของเรา</h2>
+    <form style="text-align: center;">
+        <label for="email" style="color: rgb(255, 255, 255);">อีเมล<span style="color: red;">*</span></label><br>
+        <input type="email" id="email" name="email" required placeholder="กรอกอีเมล"><br><br>
+        <label for="username" style="color: rgb(255, 255, 255);">ชื่อผู้ใช้<span style="color: red;">*</span></label><br>
+        <input type="text" id="username" name="username" required placeholder="กรอกชื่อผู้ใช้"><br><br>
+        <label for="password" style="color: rgb(255, 255, 255);">รหัสผ่าน<span style="color: red;">*</span></label><br>
+        <input type="password" id="password" name="password" required placeholder="กรอกรหัสผ่าน"><br><br>
+        <label for="confirm_password" style="color: rgb(255, 255, 255);">ยืนยันรหัสผ่าน<span style="color: red;">*</span></label><br>
+        <input type="password" id="confirm_password" name="confirm_password" required placeholder="ยืนยันรหัสผ่าน"><br><br>
+        <label for="Display Name" style="color: rgb(255, 255, 255);">ชื่อที่แสดง(ไม่บังคับ)</label><br>
+        <input type="text" id="Display Name" name="Display Name" required placeholder="กรอกชื่อที่แสดง"><br><br>
+        <div style="
+  background-color: #222;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 300px;
+  color: #fff;
+  margin: 16px auto;
+">
+  <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+    <input type="checkbox" id="verify-check" style="width: 20px; height: 20px;">
+    <span>ยืนยันว่าไม่ใช่บอท</span>
+  </label>
+  <span style="font-size: 11px; color: #aaa;">VERIFY</span>
+</div>
+        <input type="submit" value="สร้างบัญชี" style="background-color: rgb(40, 157, 247); color: white; border: none; padding: 10px 20px; font-size: 16px;">
+    
+    </form>
+</body>
+</html>
